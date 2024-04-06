@@ -1,5 +1,8 @@
 # Welcome to the SurveyManagerRestApi wiki!
 
+This is a service to manage surveys using REST APIs.
+See authentication and API list below:
+
 ## Authentication:
 username: admin<br>
 password: password
